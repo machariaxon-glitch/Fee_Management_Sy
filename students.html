@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>STUDENT RECORDS</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <h1>Student Fee Records</h1>
+    <table border="1" align="center">
+
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Admission Number</th>
+        <th>Course</th>
+        <th>Fees Paid</th>
+        <th>Balance</th>
+        <th>Action</th>
+    </tr>
+
+    {%for student in student_records%}
+    <tr>
+        <td>{{student[0]}}</td>
+        <td>{{student[1]}}</td>
+        <td>{{student[2]}}</td>
+        <td>{{student[3]}}</td>
+        <td>{{student[4]}}</td>
+        <td>{{student[5]}}</td>
+
+        <td>
+
+            <a href="/edit_student/{{ student[0] }}">
+                Edit
+            </a>
+            |
+            <a href="/delete_student/{{ student[0] }}">
+                Delete
+            </a>
+        </td>
+    </tr>
+
+    {%endfor%}
+    </table>
+    
+</body>
+
+</html>

@@ -1,0 +1,29 @@
+/*style entire page*/
+body {
+    background-color: blueviolet ;
+
+    font-family: Arial;
+
+    text-align: center;
+}
+
+/*style main heading*/
+h1 {
+    color:black;
+
+    margin-top: 50px;
+}
+
+/*style paragraph*/
+p{
+    font-size: medium;
+}
+
+/*links */
+a{
+    text-decoration: none;
+    background-color: blueviolet;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
